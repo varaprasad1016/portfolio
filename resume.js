@@ -9,7 +9,7 @@
 
     const resume = {
         "name": "Varaprasad Sukala",
-        "headline": "Forward Deployed AI Engineer · MSc Data Science",
+        "headline": "AI Engineer · MSc Data Science",
         "location": "Coventry, England, United Kingdom",
         "email": "sukalavaraprasad@gmail.com",
         "links": [
@@ -17,13 +17,13 @@
             { "label": "github.com/varaprasad1016", "url": "https://github.com/varaprasad1016" }
         ],
         "summary": [
-            "As a Forward Deployed AI Engineer at Beckett's Foods, I work directly with operational teams to design, build and deploy AI and data solutions on top of the company's core systems, with a strong foundation in SQL. I ensure the efficiency, integrity, and optimization of backend databases, supporting business operations and decision-making. My responsibilities include analysing system requirements, troubleshooting database issues, improving workflows, and implementing data-driven solutions. Additionally, I take on various roles as required, adapting to evolving business needs, whether it's enhancing system functionality, integrating new technologies, or supporting cross-functional teams. My expertise in SQL and backend management plays a crucial role in maintaining and enhancing the company's operational efficiency.",
-            "At Neatcom, my data analysis initiatives are propelled by the fresh perspective, SQL and Python expertise I cultivated at Coventry University. My role pivots around extracting actionable insights, which significantly enhances our fleet management solutions. The analytical prowess honed through my recent academic journey and prior development experience at Codegnan is instrumental in enriching our educational curriculum. Certifications from Microsoft and IBM affirm my commitment to maintaining precision in our data-driven strategies."
+            "As an AI Engineer at Beckett's Foods, I work directly with operational teams to design, build and deploy AI and data solutions on top of the company's core systems, with a strong foundation in SQL. I ensure the efficiency, integrity, and optimization of backend databases, supporting business operations and decision-making. My responsibilities include analysing system requirements, troubleshooting database issues, improving workflows, and implementing data-driven solutions. Additionally, I take on various roles as required, adapting to evolving business needs, whether it's enhancing system functionality, integrating new technologies, or supporting cross-functional teams. My expertise in SQL and backend management plays a crucial role in maintaining and enhancing the company's operational efficiency.",
+            "At Neattelematics, my data analysis initiatives are propelled by the fresh perspective, SQL and Python expertise I cultivated at Coventry University. My role pivots around extracting actionable insights, which significantly enhances our fleet management solutions. The analytical prowess honed through my recent academic journey and prior development experience at Codegnan is instrumental in enriching our educational curriculum. Certifications from Microsoft and IBM affirm my commitment to maintaining precision in our data-driven strategies."
         ],
         "experience": [
-            { "id": "becketts", "title": "Forward Deployed AI Engineer", "org": "Beckett's Foods Ltd", "location": "Coventry, England, United Kingdom", "start": "2024-11", "end": null, "points": [] },
-            { "id": "neatcom", "title": "Data Analyst", "org": "Neatcom", "location": "United Kingdom", "start": "2023-03", "end": "2024-11", "points": [] },
-            { "id": "codegnan-developer", "title": "Python Developer", "org": "Codegnan", "location": "Vijayawada, Andhra Pradesh, India", "start": "2022-01", "end": "2023-01", "points": [] },
+            { "id": "becketts", "title": "AI Engineer", "org": "Beckett's Foods Ltd", "location": "Coventry, England, United Kingdom", "start": "2024-11", "end": null, "points": [] },
+            { "id": "neatcom", "title": "AI Engineer", "org": "Neattelematics", "location": "United Kingdom", "start": "2023-03", "end": "2024-11", "points": [] },
+            { "id": "codegnan-developer", "title": "Python Developer", "org": "Codegnan", "location": "Vijayawada, Andhra Pradesh, India", "start": "2022-01", "end": "2023-02", "points": [] },
             { "id": "codegnan-intern", "title": "Data Science Intern", "org": "Codegnan", "location": "Vijayawada, Andhra Pradesh, India", "start": "2020-12", "end": "2021-05", "points": [] }
         ],
         "education": [
@@ -372,3 +372,4 @@
     // For debugging in the console and for the test harness.
     window.PortfolioResume = { resume, monthsInRole, formatDuration, formatRange, loadJsPDF, buildResume };
 })();
+
